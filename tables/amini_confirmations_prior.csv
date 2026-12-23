@@ -1,0 +1,691 @@
+﻿budget,method,item_id,p,rate_class,confirmability,hit
+0.05,APGAI,RouteScenario_10,1,always,all_orders,0
+0.05,APGAI,RouteScenario_11,0.5,moderate,no_order,0
+0.05,APGAI,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,APGAI,RouteScenario_13,0.9,high,some_orders,0
+0.05,APGAI,RouteScenario_14,1,always,all_orders,0
+0.05,APGAI,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,APGAI,RouteScenario_16,0.8,high,all_orders,0
+0.05,APGAI,RouteScenario_17,0.4,moderate,no_order,0
+0.05,APGAI,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,APGAI,RouteScenario_20,0.9,high,some_orders,0
+0.05,APGAI,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,APGAI,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,APGAI,RouteScenario_24,0.8,high,no_order,0
+0.05,APGAI,RouteScenario_26,0.4,moderate,no_order,0
+0.05,APGAI,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,APGAI,RouteScenario_31,0.35,moderate,no_order,0
+0.05,APGAI,RouteScenario_32,1,always,all_orders,0
+0.05,APGAI,RouteScenario_33,1,always,all_orders,0
+0.05,APGAI,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,APGAI,RouteScenario_6,0.5,moderate,no_order,0
+0.05,APGAI,RouteScenario_7,1,always,all_orders,0
+0.05,APGAI,RouteScenario_8,1,always,all_orders,0
+0.05,APGAI,RouteScenario_9,0.95,high,all_orders,0
+0.05,BayesUCB-Cost,RouteScenario_10,1,always,all_orders,3
+0.05,BayesUCB-Cost,RouteScenario_11,0.5,moderate,no_order,0
+0.05,BayesUCB-Cost,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_13,0.9,high,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_14,1,always,all_orders,0
+0.05,BayesUCB-Cost,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_16,0.8,high,all_orders,0
+0.05,BayesUCB-Cost,RouteScenario_17,0.4,moderate,no_order,0
+0.05,BayesUCB-Cost,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_20,0.9,high,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_24,0.8,high,no_order,0
+0.05,BayesUCB-Cost,RouteScenario_26,0.4,moderate,no_order,0
+0.05,BayesUCB-Cost,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_31,0.35,moderate,no_order,0
+0.05,BayesUCB-Cost,RouteScenario_32,1,always,all_orders,0
+0.05,BayesUCB-Cost,RouteScenario_33,1,always,all_orders,0
+0.05,BayesUCB-Cost,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,BayesUCB-Cost,RouteScenario_6,0.5,moderate,no_order,0
+0.05,BayesUCB-Cost,RouteScenario_7,1,always,all_orders,3
+0.05,BayesUCB-Cost,RouteScenario_8,1,always,all_orders,0
+0.05,BayesUCB-Cost,RouteScenario_9,0.95,high,all_orders,4
+0.05,FailRerun,RouteScenario_10,1,always,all_orders,0
+0.05,FailRerun,RouteScenario_11,0.5,moderate,no_order,0
+0.05,FailRerun,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,FailRerun,RouteScenario_13,0.9,high,some_orders,0
+0.05,FailRerun,RouteScenario_14,1,always,all_orders,1
+0.05,FailRerun,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,FailRerun,RouteScenario_16,0.8,high,all_orders,0
+0.05,FailRerun,RouteScenario_17,0.4,moderate,no_order,0
+0.05,FailRerun,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,FailRerun,RouteScenario_20,0.9,high,some_orders,0
+0.05,FailRerun,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,FailRerun,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,FailRerun,RouteScenario_24,0.8,high,no_order,0
+0.05,FailRerun,RouteScenario_26,0.4,moderate,no_order,0
+0.05,FailRerun,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,FailRerun,RouteScenario_31,0.35,moderate,no_order,0
+0.05,FailRerun,RouteScenario_32,1,always,all_orders,1
+0.05,FailRerun,RouteScenario_33,1,always,all_orders,1
+0.05,FailRerun,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,FailRerun,RouteScenario_6,0.5,moderate,no_order,0
+0.05,FailRerun,RouteScenario_7,1,always,all_orders,3
+0.05,FailRerun,RouteScenario_8,1,always,all_orders,0
+0.05,FailRerun,RouteScenario_9,0.95,high,all_orders,0
+0.05,Mean Planning,RouteScenario_10,1,always,all_orders,2
+0.05,Mean Planning,RouteScenario_11,0.5,moderate,no_order,0
+0.05,Mean Planning,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,Mean Planning,RouteScenario_13,0.9,high,some_orders,0
+0.05,Mean Planning,RouteScenario_14,1,always,all_orders,1
+0.05,Mean Planning,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,Mean Planning,RouteScenario_16,0.8,high,all_orders,0
+0.05,Mean Planning,RouteScenario_17,0.4,moderate,no_order,0
+0.05,Mean Planning,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,Mean Planning,RouteScenario_20,0.9,high,some_orders,0
+0.05,Mean Planning,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,Mean Planning,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,Mean Planning,RouteScenario_24,0.8,high,no_order,0
+0.05,Mean Planning,RouteScenario_26,0.4,moderate,no_order,0
+0.05,Mean Planning,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,Mean Planning,RouteScenario_31,0.35,moderate,no_order,0
+0.05,Mean Planning,RouteScenario_32,1,always,all_orders,0
+0.05,Mean Planning,RouteScenario_33,1,always,all_orders,3
+0.05,Mean Planning,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,Mean Planning,RouteScenario_6,0.5,moderate,no_order,0
+0.05,Mean Planning,RouteScenario_7,1,always,all_orders,2
+0.05,Mean Planning,RouteScenario_8,1,always,all_orders,3
+0.05,Mean Planning,RouteScenario_9,0.95,high,all_orders,2
+0.05,Murphy Sampling,RouteScenario_10,1,always,all_orders,0
+0.05,Murphy Sampling,RouteScenario_11,0.5,moderate,no_order,0
+0.05,Murphy Sampling,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,Murphy Sampling,RouteScenario_13,0.9,high,some_orders,0
+0.05,Murphy Sampling,RouteScenario_14,1,always,all_orders,0
+0.05,Murphy Sampling,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,Murphy Sampling,RouteScenario_16,0.8,high,all_orders,0
+0.05,Murphy Sampling,RouteScenario_17,0.4,moderate,no_order,0
+0.05,Murphy Sampling,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,Murphy Sampling,RouteScenario_20,0.9,high,some_orders,0
+0.05,Murphy Sampling,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,Murphy Sampling,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,Murphy Sampling,RouteScenario_24,0.8,high,no_order,0
+0.05,Murphy Sampling,RouteScenario_26,0.4,moderate,no_order,0
+0.05,Murphy Sampling,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,Murphy Sampling,RouteScenario_31,0.35,moderate,no_order,0
+0.05,Murphy Sampling,RouteScenario_32,1,always,all_orders,0
+0.05,Murphy Sampling,RouteScenario_33,1,always,all_orders,0
+0.05,Murphy Sampling,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,Murphy Sampling,RouteScenario_6,0.5,moderate,no_order,0
+0.05,Murphy Sampling,RouteScenario_7,1,always,all_orders,0
+0.05,Murphy Sampling,RouteScenario_8,1,always,all_orders,0
+0.05,Murphy Sampling,RouteScenario_9,0.95,high,all_orders,0
+0.05,OptimisticScoreCost,RouteScenario_10,1,always,all_orders,2
+0.05,OptimisticScoreCost,RouteScenario_11,0.5,moderate,no_order,0
+0.05,OptimisticScoreCost,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_13,0.9,high,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_14,1,always,all_orders,0
+0.05,OptimisticScoreCost,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_16,0.8,high,all_orders,0
+0.05,OptimisticScoreCost,RouteScenario_17,0.4,moderate,no_order,0
+0.05,OptimisticScoreCost,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_20,0.9,high,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_24,0.8,high,no_order,0
+0.05,OptimisticScoreCost,RouteScenario_26,0.4,moderate,no_order,0
+0.05,OptimisticScoreCost,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_31,0.35,moderate,no_order,0
+0.05,OptimisticScoreCost,RouteScenario_32,1,always,all_orders,0
+0.05,OptimisticScoreCost,RouteScenario_33,1,always,all_orders,0
+0.05,OptimisticScoreCost,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,OptimisticScoreCost,RouteScenario_6,0.5,moderate,no_order,0
+0.05,OptimisticScoreCost,RouteScenario_7,1,always,all_orders,3
+0.05,OptimisticScoreCost,RouteScenario_8,1,always,all_orders,1
+0.05,OptimisticScoreCost,RouteScenario_9,0.95,high,all_orders,5
+0.05,ReproAlloc,RouteScenario_10,1,always,all_orders,4
+0.05,ReproAlloc,RouteScenario_11,0.5,moderate,no_order,0
+0.05,ReproAlloc,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,ReproAlloc,RouteScenario_13,0.9,high,some_orders,0
+0.05,ReproAlloc,RouteScenario_14,1,always,all_orders,1
+0.05,ReproAlloc,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,ReproAlloc,RouteScenario_16,0.8,high,all_orders,0
+0.05,ReproAlloc,RouteScenario_17,0.4,moderate,no_order,0
+0.05,ReproAlloc,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,ReproAlloc,RouteScenario_20,0.9,high,some_orders,0
+0.05,ReproAlloc,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,ReproAlloc,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,ReproAlloc,RouteScenario_24,0.8,high,no_order,0
+0.05,ReproAlloc,RouteScenario_26,0.4,moderate,no_order,0
+0.05,ReproAlloc,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,ReproAlloc,RouteScenario_31,0.35,moderate,no_order,0
+0.05,ReproAlloc,RouteScenario_32,1,always,all_orders,0
+0.05,ReproAlloc,RouteScenario_33,1,always,all_orders,2
+0.05,ReproAlloc,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,ReproAlloc,RouteScenario_6,0.5,moderate,no_order,0
+0.05,ReproAlloc,RouteScenario_7,1,always,all_orders,2
+0.05,ReproAlloc,RouteScenario_8,1,always,all_orders,5
+0.05,ReproAlloc,RouteScenario_9,0.95,high,all_orders,4
+0.05,RerunK-10,RouteScenario_10,1,always,all_orders,0
+0.05,RerunK-10,RouteScenario_11,0.5,moderate,no_order,0
+0.05,RerunK-10,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,RerunK-10,RouteScenario_13,0.9,high,some_orders,0
+0.05,RerunK-10,RouteScenario_14,1,always,all_orders,1
+0.05,RerunK-10,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,RerunK-10,RouteScenario_16,0.8,high,all_orders,1
+0.05,RerunK-10,RouteScenario_17,0.4,moderate,no_order,0
+0.05,RerunK-10,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,RerunK-10,RouteScenario_20,0.9,high,some_orders,0
+0.05,RerunK-10,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,RerunK-10,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,RerunK-10,RouteScenario_24,0.8,high,no_order,0
+0.05,RerunK-10,RouteScenario_26,0.4,moderate,no_order,0
+0.05,RerunK-10,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,RerunK-10,RouteScenario_31,0.35,moderate,no_order,0
+0.05,RerunK-10,RouteScenario_32,1,always,all_orders,1
+0.05,RerunK-10,RouteScenario_33,1,always,all_orders,1
+0.05,RerunK-10,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,RerunK-10,RouteScenario_6,0.5,moderate,no_order,0
+0.05,RerunK-10,RouteScenario_7,1,always,all_orders,1
+0.05,RerunK-10,RouteScenario_8,1,always,all_orders,2
+0.05,RerunK-10,RouteScenario_9,0.95,high,all_orders,0
+0.05,ScoreCost,RouteScenario_10,1,always,all_orders,1
+0.05,ScoreCost,RouteScenario_11,0.5,moderate,no_order,0
+0.05,ScoreCost,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,ScoreCost,RouteScenario_13,0.9,high,some_orders,1
+0.05,ScoreCost,RouteScenario_14,1,always,all_orders,1
+0.05,ScoreCost,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,ScoreCost,RouteScenario_16,0.8,high,all_orders,1
+0.05,ScoreCost,RouteScenario_17,0.4,moderate,no_order,0
+0.05,ScoreCost,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,ScoreCost,RouteScenario_20,0.9,high,some_orders,0
+0.05,ScoreCost,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,ScoreCost,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,ScoreCost,RouteScenario_24,0.8,high,no_order,0
+0.05,ScoreCost,RouteScenario_26,0.4,moderate,no_order,0
+0.05,ScoreCost,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,ScoreCost,RouteScenario_31,0.35,moderate,no_order,0
+0.05,ScoreCost,RouteScenario_32,1,always,all_orders,0
+0.05,ScoreCost,RouteScenario_33,1,always,all_orders,2
+0.05,ScoreCost,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,ScoreCost,RouteScenario_6,0.5,moderate,no_order,0
+0.05,ScoreCost,RouteScenario_7,1,always,all_orders,4
+0.05,ScoreCost,RouteScenario_8,1,always,all_orders,1
+0.05,ScoreCost,RouteScenario_9,0.95,high,all_orders,1
+0.05,Uniform,RouteScenario_10,1,always,all_orders,0
+0.05,Uniform,RouteScenario_11,0.5,moderate,no_order,0
+0.05,Uniform,RouteScenario_12,0.45,moderate,some_orders,0
+0.05,Uniform,RouteScenario_13,0.9,high,some_orders,0
+0.05,Uniform,RouteScenario_14,1,always,all_orders,0
+0.05,Uniform,RouteScenario_15,0.5,moderate,some_orders,0
+0.05,Uniform,RouteScenario_16,0.8,high,all_orders,0
+0.05,Uniform,RouteScenario_17,0.4,moderate,no_order,0
+0.05,Uniform,RouteScenario_18,0.55,moderate,some_orders,0
+0.05,Uniform,RouteScenario_20,0.9,high,some_orders,0
+0.05,Uniform,RouteScenario_22,0.45,moderate,some_orders,0
+0.05,Uniform,RouteScenario_23,0.5,moderate,some_orders,0
+0.05,Uniform,RouteScenario_24,0.8,high,no_order,0
+0.05,Uniform,RouteScenario_26,0.4,moderate,no_order,0
+0.05,Uniform,RouteScenario_30,0.65,moderate,some_orders,0
+0.05,Uniform,RouteScenario_31,0.35,moderate,no_order,0
+0.05,Uniform,RouteScenario_32,1,always,all_orders,0
+0.05,Uniform,RouteScenario_33,1,always,all_orders,0
+0.05,Uniform,RouteScenario_35,0.55,moderate,some_orders,0
+0.05,Uniform,RouteScenario_6,0.5,moderate,no_order,0
+0.05,Uniform,RouteScenario_7,1,always,all_orders,0
+0.05,Uniform,RouteScenario_8,1,always,all_orders,0
+0.05,Uniform,RouteScenario_9,0.95,high,all_orders,0
+0.1,APGAI,RouteScenario_10,1,always,all_orders,6
+0.1,APGAI,RouteScenario_11,0.5,moderate,no_order,0
+0.1,APGAI,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,APGAI,RouteScenario_13,0.9,high,some_orders,0
+0.1,APGAI,RouteScenario_14,1,always,all_orders,0
+0.1,APGAI,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,APGAI,RouteScenario_16,0.8,high,all_orders,0
+0.1,APGAI,RouteScenario_17,0.4,moderate,no_order,0
+0.1,APGAI,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,APGAI,RouteScenario_20,0.9,high,some_orders,0
+0.1,APGAI,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,APGAI,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,APGAI,RouteScenario_24,0.8,high,no_order,0
+0.1,APGAI,RouteScenario_26,0.4,moderate,no_order,0
+0.1,APGAI,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,APGAI,RouteScenario_31,0.35,moderate,no_order,0
+0.1,APGAI,RouteScenario_32,1,always,all_orders,0
+0.1,APGAI,RouteScenario_33,1,always,all_orders,0
+0.1,APGAI,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,APGAI,RouteScenario_6,0.5,moderate,no_order,0
+0.1,APGAI,RouteScenario_7,1,always,all_orders,2
+0.1,APGAI,RouteScenario_8,1,always,all_orders,2
+0.1,APGAI,RouteScenario_9,0.95,high,all_orders,8
+0.1,BayesUCB-Cost,RouteScenario_10,1,always,all_orders,4
+0.1,BayesUCB-Cost,RouteScenario_11,0.5,moderate,no_order,0
+0.1,BayesUCB-Cost,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_13,0.9,high,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_14,1,always,all_orders,2
+0.1,BayesUCB-Cost,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_16,0.8,high,all_orders,0
+0.1,BayesUCB-Cost,RouteScenario_17,0.4,moderate,no_order,0
+0.1,BayesUCB-Cost,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_20,0.9,high,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_24,0.8,high,no_order,0
+0.1,BayesUCB-Cost,RouteScenario_26,0.4,moderate,no_order,0
+0.1,BayesUCB-Cost,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_31,0.35,moderate,no_order,0
+0.1,BayesUCB-Cost,RouteScenario_32,1,always,all_orders,0
+0.1,BayesUCB-Cost,RouteScenario_33,1,always,all_orders,0
+0.1,BayesUCB-Cost,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,BayesUCB-Cost,RouteScenario_6,0.5,moderate,no_order,0
+0.1,BayesUCB-Cost,RouteScenario_7,1,always,all_orders,2
+0.1,BayesUCB-Cost,RouteScenario_8,1,always,all_orders,4
+0.1,BayesUCB-Cost,RouteScenario_9,0.95,high,all_orders,5
+0.1,FailRerun,RouteScenario_10,1,always,all_orders,1
+0.1,FailRerun,RouteScenario_11,0.5,moderate,no_order,0
+0.1,FailRerun,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,FailRerun,RouteScenario_13,0.9,high,some_orders,0
+0.1,FailRerun,RouteScenario_14,1,always,all_orders,1
+0.1,FailRerun,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,FailRerun,RouteScenario_16,0.8,high,all_orders,0
+0.1,FailRerun,RouteScenario_17,0.4,moderate,no_order,0
+0.1,FailRerun,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,FailRerun,RouteScenario_20,0.9,high,some_orders,0
+0.1,FailRerun,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,FailRerun,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,FailRerun,RouteScenario_24,0.8,high,no_order,0
+0.1,FailRerun,RouteScenario_26,0.4,moderate,no_order,0
+0.1,FailRerun,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,FailRerun,RouteScenario_31,0.35,moderate,no_order,0
+0.1,FailRerun,RouteScenario_32,1,always,all_orders,3
+0.1,FailRerun,RouteScenario_33,1,always,all_orders,3
+0.1,FailRerun,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,FailRerun,RouteScenario_6,0.5,moderate,no_order,0
+0.1,FailRerun,RouteScenario_7,1,always,all_orders,1
+0.1,FailRerun,RouteScenario_8,1,always,all_orders,3
+0.1,FailRerun,RouteScenario_9,0.95,high,all_orders,0
+0.1,Mean Planning,RouteScenario_10,1,always,all_orders,3
+0.1,Mean Planning,RouteScenario_11,0.5,moderate,no_order,0
+0.1,Mean Planning,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,Mean Planning,RouteScenario_13,0.9,high,some_orders,0
+0.1,Mean Planning,RouteScenario_14,1,always,all_orders,1
+0.1,Mean Planning,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,Mean Planning,RouteScenario_16,0.8,high,all_orders,3
+0.1,Mean Planning,RouteScenario_17,0.4,moderate,no_order,0
+0.1,Mean Planning,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,Mean Planning,RouteScenario_20,0.9,high,some_orders,0
+0.1,Mean Planning,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,Mean Planning,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,Mean Planning,RouteScenario_24,0.8,high,no_order,0
+0.1,Mean Planning,RouteScenario_26,0.4,moderate,no_order,0
+0.1,Mean Planning,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,Mean Planning,RouteScenario_31,0.35,moderate,no_order,0
+0.1,Mean Planning,RouteScenario_32,1,always,all_orders,2
+0.1,Mean Planning,RouteScenario_33,1,always,all_orders,2
+0.1,Mean Planning,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,Mean Planning,RouteScenario_6,0.5,moderate,no_order,0
+0.1,Mean Planning,RouteScenario_7,1,always,all_orders,3
+0.1,Mean Planning,RouteScenario_8,1,always,all_orders,3
+0.1,Mean Planning,RouteScenario_9,0.95,high,all_orders,4
+0.1,Murphy Sampling,RouteScenario_10,1,always,all_orders,0
+0.1,Murphy Sampling,RouteScenario_11,0.5,moderate,no_order,0
+0.1,Murphy Sampling,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,Murphy Sampling,RouteScenario_13,0.9,high,some_orders,0
+0.1,Murphy Sampling,RouteScenario_14,1,always,all_orders,1
+0.1,Murphy Sampling,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,Murphy Sampling,RouteScenario_16,0.8,high,all_orders,0
+0.1,Murphy Sampling,RouteScenario_17,0.4,moderate,no_order,0
+0.1,Murphy Sampling,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,Murphy Sampling,RouteScenario_20,0.9,high,some_orders,0
+0.1,Murphy Sampling,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,Murphy Sampling,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,Murphy Sampling,RouteScenario_24,0.8,high,no_order,0
+0.1,Murphy Sampling,RouteScenario_26,0.4,moderate,no_order,0
+0.1,Murphy Sampling,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,Murphy Sampling,RouteScenario_31,0.35,moderate,no_order,0
+0.1,Murphy Sampling,RouteScenario_32,1,always,all_orders,0
+0.1,Murphy Sampling,RouteScenario_33,1,always,all_orders,0
+0.1,Murphy Sampling,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,Murphy Sampling,RouteScenario_6,0.5,moderate,no_order,0
+0.1,Murphy Sampling,RouteScenario_7,1,always,all_orders,0
+0.1,Murphy Sampling,RouteScenario_8,1,always,all_orders,2
+0.1,Murphy Sampling,RouteScenario_9,0.95,high,all_orders,0
+0.1,OptimisticScoreCost,RouteScenario_10,1,always,all_orders,2
+0.1,OptimisticScoreCost,RouteScenario_11,0.5,moderate,no_order,0
+0.1,OptimisticScoreCost,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_13,0.9,high,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_14,1,always,all_orders,4
+0.1,OptimisticScoreCost,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_16,0.8,high,all_orders,0
+0.1,OptimisticScoreCost,RouteScenario_17,0.4,moderate,no_order,0
+0.1,OptimisticScoreCost,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_20,0.9,high,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_24,0.8,high,no_order,0
+0.1,OptimisticScoreCost,RouteScenario_26,0.4,moderate,no_order,0
+0.1,OptimisticScoreCost,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_31,0.35,moderate,no_order,0
+0.1,OptimisticScoreCost,RouteScenario_32,1,always,all_orders,0
+0.1,OptimisticScoreCost,RouteScenario_33,1,always,all_orders,0
+0.1,OptimisticScoreCost,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,OptimisticScoreCost,RouteScenario_6,0.5,moderate,no_order,0
+0.1,OptimisticScoreCost,RouteScenario_7,1,always,all_orders,3
+0.1,OptimisticScoreCost,RouteScenario_8,1,always,all_orders,7
+0.1,OptimisticScoreCost,RouteScenario_9,0.95,high,all_orders,9
+0.1,ReproAlloc,RouteScenario_10,1,always,all_orders,9
+0.1,ReproAlloc,RouteScenario_11,0.5,moderate,no_order,0
+0.1,ReproAlloc,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,ReproAlloc,RouteScenario_13,0.9,high,some_orders,1
+0.1,ReproAlloc,RouteScenario_14,1,always,all_orders,6
+0.1,ReproAlloc,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,ReproAlloc,RouteScenario_16,0.8,high,all_orders,1
+0.1,ReproAlloc,RouteScenario_17,0.4,moderate,no_order,0
+0.1,ReproAlloc,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,ReproAlloc,RouteScenario_20,0.9,high,some_orders,0
+0.1,ReproAlloc,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,ReproAlloc,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,ReproAlloc,RouteScenario_24,0.8,high,no_order,0
+0.1,ReproAlloc,RouteScenario_26,0.4,moderate,no_order,0
+0.1,ReproAlloc,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,ReproAlloc,RouteScenario_31,0.35,moderate,no_order,0
+0.1,ReproAlloc,RouteScenario_32,1,always,all_orders,0
+0.1,ReproAlloc,RouteScenario_33,1,always,all_orders,5
+0.1,ReproAlloc,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,ReproAlloc,RouteScenario_6,0.5,moderate,no_order,0
+0.1,ReproAlloc,RouteScenario_7,1,always,all_orders,5
+0.1,ReproAlloc,RouteScenario_8,1,always,all_orders,6
+0.1,ReproAlloc,RouteScenario_9,0.95,high,all_orders,6
+0.1,RerunK-10,RouteScenario_10,1,always,all_orders,3
+0.1,RerunK-10,RouteScenario_11,0.5,moderate,no_order,0
+0.1,RerunK-10,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,RerunK-10,RouteScenario_13,0.9,high,some_orders,0
+0.1,RerunK-10,RouteScenario_14,1,always,all_orders,3
+0.1,RerunK-10,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,RerunK-10,RouteScenario_16,0.8,high,all_orders,2
+0.1,RerunK-10,RouteScenario_17,0.4,moderate,no_order,0
+0.1,RerunK-10,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,RerunK-10,RouteScenario_20,0.9,high,some_orders,0
+0.1,RerunK-10,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,RerunK-10,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,RerunK-10,RouteScenario_24,0.8,high,no_order,0
+0.1,RerunK-10,RouteScenario_26,0.4,moderate,no_order,0
+0.1,RerunK-10,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,RerunK-10,RouteScenario_31,0.35,moderate,no_order,0
+0.1,RerunK-10,RouteScenario_32,1,always,all_orders,1
+0.1,RerunK-10,RouteScenario_33,1,always,all_orders,1
+0.1,RerunK-10,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,RerunK-10,RouteScenario_6,0.5,moderate,no_order,0
+0.1,RerunK-10,RouteScenario_7,1,always,all_orders,4
+0.1,RerunK-10,RouteScenario_8,1,always,all_orders,3
+0.1,RerunK-10,RouteScenario_9,0.95,high,all_orders,2
+0.1,ScoreCost,RouteScenario_10,1,always,all_orders,5
+0.1,ScoreCost,RouteScenario_11,0.5,moderate,no_order,0
+0.1,ScoreCost,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,ScoreCost,RouteScenario_13,0.9,high,some_orders,0
+0.1,ScoreCost,RouteScenario_14,1,always,all_orders,4
+0.1,ScoreCost,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,ScoreCost,RouteScenario_16,0.8,high,all_orders,0
+0.1,ScoreCost,RouteScenario_17,0.4,moderate,no_order,0
+0.1,ScoreCost,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,ScoreCost,RouteScenario_20,0.9,high,some_orders,0
+0.1,ScoreCost,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,ScoreCost,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,ScoreCost,RouteScenario_24,0.8,high,no_order,0
+0.1,ScoreCost,RouteScenario_26,0.4,moderate,no_order,0
+0.1,ScoreCost,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,ScoreCost,RouteScenario_31,0.35,moderate,no_order,0
+0.1,ScoreCost,RouteScenario_32,1,always,all_orders,0
+0.1,ScoreCost,RouteScenario_33,1,always,all_orders,5
+0.1,ScoreCost,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,ScoreCost,RouteScenario_6,0.5,moderate,no_order,0
+0.1,ScoreCost,RouteScenario_7,1,always,all_orders,3
+0.1,ScoreCost,RouteScenario_8,1,always,all_orders,7
+0.1,ScoreCost,RouteScenario_9,0.95,high,all_orders,5
+0.1,Uniform,RouteScenario_10,1,always,all_orders,0
+0.1,Uniform,RouteScenario_11,0.5,moderate,no_order,0
+0.1,Uniform,RouteScenario_12,0.45,moderate,some_orders,0
+0.1,Uniform,RouteScenario_13,0.9,high,some_orders,0
+0.1,Uniform,RouteScenario_14,1,always,all_orders,0
+0.1,Uniform,RouteScenario_15,0.5,moderate,some_orders,0
+0.1,Uniform,RouteScenario_16,0.8,high,all_orders,0
+0.1,Uniform,RouteScenario_17,0.4,moderate,no_order,0
+0.1,Uniform,RouteScenario_18,0.55,moderate,some_orders,0
+0.1,Uniform,RouteScenario_20,0.9,high,some_orders,0
+0.1,Uniform,RouteScenario_22,0.45,moderate,some_orders,0
+0.1,Uniform,RouteScenario_23,0.5,moderate,some_orders,0
+0.1,Uniform,RouteScenario_24,0.8,high,no_order,0
+0.1,Uniform,RouteScenario_26,0.4,moderate,no_order,0
+0.1,Uniform,RouteScenario_30,0.65,moderate,some_orders,0
+0.1,Uniform,RouteScenario_31,0.35,moderate,no_order,0
+0.1,Uniform,RouteScenario_32,1,always,all_orders,0
+0.1,Uniform,RouteScenario_33,1,always,all_orders,0
+0.1,Uniform,RouteScenario_35,0.55,moderate,some_orders,0
+0.1,Uniform,RouteScenario_6,0.5,moderate,no_order,0
+0.1,Uniform,RouteScenario_7,1,always,all_orders,0
+0.1,Uniform,RouteScenario_8,1,always,all_orders,0
+0.1,Uniform,RouteScenario_9,0.95,high,all_orders,0
+0.2,APGAI,RouteScenario_10,1,always,all_orders,12
+0.2,APGAI,RouteScenario_11,0.5,moderate,no_order,0
+0.2,APGAI,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,APGAI,RouteScenario_13,0.9,high,some_orders,0
+0.2,APGAI,RouteScenario_14,1,always,all_orders,11
+0.2,APGAI,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,APGAI,RouteScenario_16,0.8,high,all_orders,0
+0.2,APGAI,RouteScenario_17,0.4,moderate,no_order,0
+0.2,APGAI,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,APGAI,RouteScenario_20,0.9,high,some_orders,0
+0.2,APGAI,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,APGAI,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,APGAI,RouteScenario_24,0.8,high,no_order,0
+0.2,APGAI,RouteScenario_26,0.4,moderate,no_order,0
+0.2,APGAI,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,APGAI,RouteScenario_31,0.35,moderate,no_order,0
+0.2,APGAI,RouteScenario_32,1,always,all_orders,0
+0.2,APGAI,RouteScenario_33,1,always,all_orders,8
+0.2,APGAI,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,APGAI,RouteScenario_6,0.5,moderate,no_order,0
+0.2,APGAI,RouteScenario_7,1,always,all_orders,11
+0.2,APGAI,RouteScenario_8,1,always,all_orders,12
+0.2,APGAI,RouteScenario_9,0.95,high,all_orders,9
+0.2,BayesUCB-Cost,RouteScenario_10,1,always,all_orders,9
+0.2,BayesUCB-Cost,RouteScenario_11,0.5,moderate,no_order,0
+0.2,BayesUCB-Cost,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_13,0.9,high,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_14,1,always,all_orders,4
+0.2,BayesUCB-Cost,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_16,0.8,high,all_orders,0
+0.2,BayesUCB-Cost,RouteScenario_17,0.4,moderate,no_order,0
+0.2,BayesUCB-Cost,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_20,0.9,high,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_24,0.8,high,no_order,0
+0.2,BayesUCB-Cost,RouteScenario_26,0.4,moderate,no_order,0
+0.2,BayesUCB-Cost,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_31,0.35,moderate,no_order,0
+0.2,BayesUCB-Cost,RouteScenario_32,1,always,all_orders,0
+0.2,BayesUCB-Cost,RouteScenario_33,1,always,all_orders,0
+0.2,BayesUCB-Cost,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,BayesUCB-Cost,RouteScenario_6,0.5,moderate,no_order,0
+0.2,BayesUCB-Cost,RouteScenario_7,1,always,all_orders,5
+0.2,BayesUCB-Cost,RouteScenario_8,1,always,all_orders,10
+0.2,BayesUCB-Cost,RouteScenario_9,0.95,high,all_orders,10
+0.2,FailRerun,RouteScenario_10,1,always,all_orders,3
+0.2,FailRerun,RouteScenario_11,0.5,moderate,no_order,0
+0.2,FailRerun,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,FailRerun,RouteScenario_13,0.9,high,some_orders,1
+0.2,FailRerun,RouteScenario_14,1,always,all_orders,5
+0.2,FailRerun,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,FailRerun,RouteScenario_16,0.8,high,all_orders,2
+0.2,FailRerun,RouteScenario_17,0.4,moderate,no_order,0
+0.2,FailRerun,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,FailRerun,RouteScenario_20,0.9,high,some_orders,0
+0.2,FailRerun,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,FailRerun,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,FailRerun,RouteScenario_24,0.8,high,no_order,0
+0.2,FailRerun,RouteScenario_26,0.4,moderate,no_order,0
+0.2,FailRerun,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,FailRerun,RouteScenario_31,0.35,moderate,no_order,0
+0.2,FailRerun,RouteScenario_32,1,always,all_orders,4
+0.2,FailRerun,RouteScenario_33,1,always,all_orders,3
+0.2,FailRerun,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,FailRerun,RouteScenario_6,0.5,moderate,no_order,0
+0.2,FailRerun,RouteScenario_7,1,always,all_orders,2
+0.2,FailRerun,RouteScenario_8,1,always,all_orders,2
+0.2,FailRerun,RouteScenario_9,0.95,high,all_orders,1
+0.2,Mean Planning,RouteScenario_10,1,always,all_orders,5
+0.2,Mean Planning,RouteScenario_11,0.5,moderate,no_order,0
+0.2,Mean Planning,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,Mean Planning,RouteScenario_13,0.9,high,some_orders,0
+0.2,Mean Planning,RouteScenario_14,1,always,all_orders,5
+0.2,Mean Planning,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,Mean Planning,RouteScenario_16,0.8,high,all_orders,4
+0.2,Mean Planning,RouteScenario_17,0.4,moderate,no_order,0
+0.2,Mean Planning,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,Mean Planning,RouteScenario_20,0.9,high,some_orders,0
+0.2,Mean Planning,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,Mean Planning,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,Mean Planning,RouteScenario_24,0.8,high,no_order,0
+0.2,Mean Planning,RouteScenario_26,0.4,moderate,no_order,0
+0.2,Mean Planning,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,Mean Planning,RouteScenario_31,0.35,moderate,no_order,0
+0.2,Mean Planning,RouteScenario_32,1,always,all_orders,8
+0.2,Mean Planning,RouteScenario_33,1,always,all_orders,5
+0.2,Mean Planning,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,Mean Planning,RouteScenario_6,0.5,moderate,no_order,0
+0.2,Mean Planning,RouteScenario_7,1,always,all_orders,6
+0.2,Mean Planning,RouteScenario_8,1,always,all_orders,8
+0.2,Mean Planning,RouteScenario_9,0.95,high,all_orders,3
+0.2,Murphy Sampling,RouteScenario_10,1,always,all_orders,10
+0.2,Murphy Sampling,RouteScenario_11,0.5,moderate,no_order,0
+0.2,Murphy Sampling,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,Murphy Sampling,RouteScenario_13,0.9,high,some_orders,1
+0.2,Murphy Sampling,RouteScenario_14,1,always,all_orders,3
+0.2,Murphy Sampling,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,Murphy Sampling,RouteScenario_16,0.8,high,all_orders,0
+0.2,Murphy Sampling,RouteScenario_17,0.4,moderate,no_order,0
+0.2,Murphy Sampling,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,Murphy Sampling,RouteScenario_20,0.9,high,some_orders,0
+0.2,Murphy Sampling,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,Murphy Sampling,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,Murphy Sampling,RouteScenario_24,0.8,high,no_order,0
+0.2,Murphy Sampling,RouteScenario_26,0.4,moderate,no_order,0
+0.2,Murphy Sampling,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,Murphy Sampling,RouteScenario_31,0.35,moderate,no_order,0
+0.2,Murphy Sampling,RouteScenario_32,1,always,all_orders,3
+0.2,Murphy Sampling,RouteScenario_33,1,always,all_orders,6
+0.2,Murphy Sampling,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,Murphy Sampling,RouteScenario_6,0.5,moderate,no_order,0
+0.2,Murphy Sampling,RouteScenario_7,1,always,all_orders,9
+0.2,Murphy Sampling,RouteScenario_8,1,always,all_orders,6
+0.2,Murphy Sampling,RouteScenario_9,0.95,high,all_orders,2
+0.2,OptimisticScoreCost,RouteScenario_10,1,always,all_orders,11
+0.2,OptimisticScoreCost,RouteScenario_11,0.5,moderate,no_order,0
+0.2,OptimisticScoreCost,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_13,0.9,high,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_14,1,always,all_orders,5
+0.2,OptimisticScoreCost,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_16,0.8,high,all_orders,0
+0.2,OptimisticScoreCost,RouteScenario_17,0.4,moderate,no_order,0
+0.2,OptimisticScoreCost,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_20,0.9,high,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_24,0.8,high,no_order,0
+0.2,OptimisticScoreCost,RouteScenario_26,0.4,moderate,no_order,0
+0.2,OptimisticScoreCost,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_31,0.35,moderate,no_order,0
+0.2,OptimisticScoreCost,RouteScenario_32,1,always,all_orders,0
+0.2,OptimisticScoreCost,RouteScenario_33,1,always,all_orders,0
+0.2,OptimisticScoreCost,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,OptimisticScoreCost,RouteScenario_6,0.5,moderate,no_order,0
+0.2,OptimisticScoreCost,RouteScenario_7,1,always,all_orders,9
+0.2,OptimisticScoreCost,RouteScenario_8,1,always,all_orders,12
+0.2,OptimisticScoreCost,RouteScenario_9,0.95,high,all_orders,12
+0.2,ReproAlloc,RouteScenario_10,1,always,all_orders,12
+0.2,ReproAlloc,RouteScenario_11,0.5,moderate,no_order,0
+0.2,ReproAlloc,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,ReproAlloc,RouteScenario_13,0.9,high,some_orders,1
+0.2,ReproAlloc,RouteScenario_14,1,always,all_orders,11
+0.2,ReproAlloc,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,ReproAlloc,RouteScenario_16,0.8,high,all_orders,1
+0.2,ReproAlloc,RouteScenario_17,0.4,moderate,no_order,0
+0.2,ReproAlloc,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,ReproAlloc,RouteScenario_20,0.9,high,some_orders,0
+0.2,ReproAlloc,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,ReproAlloc,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,ReproAlloc,RouteScenario_24,0.8,high,no_order,0
+0.2,ReproAlloc,RouteScenario_26,0.4,moderate,no_order,0
+0.2,ReproAlloc,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,ReproAlloc,RouteScenario_31,0.35,moderate,no_order,0
+0.2,ReproAlloc,RouteScenario_32,1,always,all_orders,1
+0.2,ReproAlloc,RouteScenario_33,1,always,all_orders,10
+0.2,ReproAlloc,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,ReproAlloc,RouteScenario_6,0.5,moderate,no_order,0
+0.2,ReproAlloc,RouteScenario_7,1,always,all_orders,12
+0.2,ReproAlloc,RouteScenario_8,1,always,all_orders,12
+0.2,ReproAlloc,RouteScenario_9,0.95,high,all_orders,8
+0.2,RerunK-10,RouteScenario_10,1,always,all_orders,4
+0.2,RerunK-10,RouteScenario_11,0.5,moderate,no_order,0
+0.2,RerunK-10,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,RerunK-10,RouteScenario_13,0.9,high,some_orders,0
+0.2,RerunK-10,RouteScenario_14,1,always,all_orders,4
+0.2,RerunK-10,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,RerunK-10,RouteScenario_16,0.8,high,all_orders,2
+0.2,RerunK-10,RouteScenario_17,0.4,moderate,no_order,0
+0.2,RerunK-10,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,RerunK-10,RouteScenario_20,0.9,high,some_orders,0
+0.2,RerunK-10,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,RerunK-10,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,RerunK-10,RouteScenario_24,0.8,high,no_order,0
+0.2,RerunK-10,RouteScenario_26,0.4,moderate,no_order,0
+0.2,RerunK-10,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,RerunK-10,RouteScenario_31,0.35,moderate,no_order,0
+0.2,RerunK-10,RouteScenario_32,1,always,all_orders,5
+0.2,RerunK-10,RouteScenario_33,1,always,all_orders,5
+0.2,RerunK-10,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,RerunK-10,RouteScenario_6,0.5,moderate,no_order,0
+0.2,RerunK-10,RouteScenario_7,1,always,all_orders,4
+0.2,RerunK-10,RouteScenario_8,1,always,all_orders,3
+0.2,RerunK-10,RouteScenario_9,0.95,high,all_orders,3
+0.2,ScoreCost,RouteScenario_10,1,always,all_orders,9
+0.2,ScoreCost,RouteScenario_11,0.5,moderate,no_order,0
+0.2,ScoreCost,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,ScoreCost,RouteScenario_13,0.9,high,some_orders,0
+0.2,ScoreCost,RouteScenario_14,1,always,all_orders,9
+0.2,ScoreCost,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,ScoreCost,RouteScenario_16,0.8,high,all_orders,3
+0.2,ScoreCost,RouteScenario_17,0.4,moderate,no_order,0
+0.2,ScoreCost,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,ScoreCost,RouteScenario_20,0.9,high,some_orders,0
+0.2,ScoreCost,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,ScoreCost,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,ScoreCost,RouteScenario_24,0.8,high,no_order,0
+0.2,ScoreCost,RouteScenario_26,0.4,moderate,no_order,0
+0.2,ScoreCost,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,ScoreCost,RouteScenario_31,0.35,moderate,no_order,0
+0.2,ScoreCost,RouteScenario_32,1,always,all_orders,0
+0.2,ScoreCost,RouteScenario_33,1,always,all_orders,8
+0.2,ScoreCost,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,ScoreCost,RouteScenario_6,0.5,moderate,no_order,0
+0.2,ScoreCost,RouteScenario_7,1,always,all_orders,11
+0.2,ScoreCost,RouteScenario_8,1,always,all_orders,10
+0.2,ScoreCost,RouteScenario_9,0.95,high,all_orders,7
+0.2,Uniform,RouteScenario_10,1,always,all_orders,0
+0.2,Uniform,RouteScenario_11,0.5,moderate,no_order,0
+0.2,Uniform,RouteScenario_12,0.45,moderate,some_orders,0
+0.2,Uniform,RouteScenario_13,0.9,high,some_orders,0
+0.2,Uniform,RouteScenario_14,1,always,all_orders,0
+0.2,Uniform,RouteScenario_15,0.5,moderate,some_orders,0
+0.2,Uniform,RouteScenario_16,0.8,high,all_orders,0
+0.2,Uniform,RouteScenario_17,0.4,moderate,no_order,0
+0.2,Uniform,RouteScenario_18,0.55,moderate,some_orders,0
+0.2,Uniform,RouteScenario_20,0.9,high,some_orders,0
+0.2,Uniform,RouteScenario_22,0.45,moderate,some_orders,0
+0.2,Uniform,RouteScenario_23,0.5,moderate,some_orders,0
+0.2,Uniform,RouteScenario_24,0.8,high,no_order,0
+0.2,Uniform,RouteScenario_26,0.4,moderate,no_order,0
+0.2,Uniform,RouteScenario_30,0.65,moderate,some_orders,0
+0.2,Uniform,RouteScenario_31,0.35,moderate,no_order,0
+0.2,Uniform,RouteScenario_32,1,always,all_orders,0
+0.2,Uniform,RouteScenario_33,1,always,all_orders,0
+0.2,Uniform,RouteScenario_35,0.55,moderate,some_orders,0
+0.2,Uniform,RouteScenario_6,0.5,moderate,no_order,0
+0.2,Uniform,RouteScenario_7,1,always,all_orders,0
+0.2,Uniform,RouteScenario_8,1,always,all_orders,1
+0.2,Uniform,RouteScenario_9,0.95,high,all_orders,0
