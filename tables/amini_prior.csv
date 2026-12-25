@@ -1,0 +1,241 @@
+﻿budget,method,N,mean_count,recall,reachable_mean,stratum
+0.05,APGAI,23,0,0,8.0833333,all
+0.05,BayesUCB-Cost,23,0.83333333,0.036231884,8.0833333,all
+0.05,FailRerun,23,0.5,0.02173913,8.0833333,all
+0.05,Mean Planning,23,1.0833333,0.047101449,8.0833333,all
+0.05,Murphy Sampling,23,0,0,8.0833333,all
+0.05,OptimisticScoreCost,23,0.91666667,0.039855072,8.0833333,all
+0.05,ReproAlloc,23,1.5,0.065217391,8.0833333,all
+0.05,RerunK-10,23,0.58333333,0.025362319,8.0833333,all
+0.05,ScoreCost,23,1,0.043478261,8.0833333,all
+0.05,Uniform,23,0,0,8.0833333,all
+0.1,APGAI,23,1.5,0.065217391,8.0833333,all
+0.1,BayesUCB-Cost,23,1.4166667,0.061594203,8.0833333,all
+0.1,FailRerun,23,1,0.043478261,8.0833333,all
+0.1,Mean Planning,23,1.75,0.076086957,8.0833333,all
+0.1,Murphy Sampling,23,0.25,0.010869565,8.0833333,all
+0.1,OptimisticScoreCost,23,2.0833333,0.09057971,8.0833333,all
+0.1,ReproAlloc,23,3.25,0.14130435,8.0833333,all
+0.1,RerunK-10,23,1.5833333,0.06884058,8.0833333,all
+0.1,ScoreCost,23,2.4166667,0.10507246,8.0833333,all
+0.1,Uniform,23,0,0,8.0833333,all
+0.2,APGAI,23,5.25,0.22826087,8.0833333,all
+0.2,BayesUCB-Cost,23,3.1666667,0.13768116,8.0833333,all
+0.2,FailRerun,23,1.9166667,0.083333333,8.0833333,all
+0.2,Mean Planning,23,3.6666667,0.15942029,8.0833333,all
+0.2,Murphy Sampling,23,3.3333333,0.14492754,8.0833333,all
+0.2,OptimisticScoreCost,23,4.0833333,0.17753623,8.0833333,all
+0.2,ReproAlloc,23,5.6666667,0.24637681,8.0833333,all
+0.2,RerunK-10,23,2.5,0.10869565,8.0833333,all
+0.2,ScoreCost,23,4.75,0.20652174,8.0833333,all
+0.2,Uniform,23,0.083333333,0.0036231884,8.0833333,all
+0.05,APGAI,17,0,0,2.0833333,flaky
+0.05,BayesUCB-Cost,17,0.33333333,0.019607843,2.0833333,flaky
+0.05,FailRerun,17,0,0,2.0833333,flaky
+0.05,Mean Planning,17,0.16666667,0.0098039216,2.0833333,flaky
+0.05,Murphy Sampling,17,0,0,2.0833333,flaky
+0.05,OptimisticScoreCost,17,0.41666667,0.024509804,2.0833333,flaky
+0.05,ReproAlloc,17,0.33333333,0.019607843,2.0833333,flaky
+0.05,RerunK-10,17,0.083333333,0.0049019608,2.0833333,flaky
+0.05,ScoreCost,17,0.25,0.014705882,2.0833333,flaky
+0.05,Uniform,17,0,0,2.0833333,flaky
+0.1,APGAI,17,0.66666667,0.039215686,2.0833333,flaky
+0.1,BayesUCB-Cost,17,0.41666667,0.024509804,2.0833333,flaky
+0.1,FailRerun,17,0,0,2.0833333,flaky
+0.1,Mean Planning,17,0.58333333,0.034313725,2.0833333,flaky
+0.1,Murphy Sampling,17,0,0,2.0833333,flaky
+0.1,OptimisticScoreCost,17,0.75,0.044117647,2.0833333,flaky
+0.1,ReproAlloc,17,0.66666667,0.039215686,2.0833333,flaky
+0.1,RerunK-10,17,0.33333333,0.019607843,2.0833333,flaky
+0.1,ScoreCost,17,0.41666667,0.024509804,2.0833333,flaky
+0.1,Uniform,17,0,0,2.0833333,flaky
+0.2,APGAI,17,0.75,0.044117647,2.0833333,flaky
+0.2,BayesUCB-Cost,17,0.83333333,0.049019608,2.0833333,flaky
+0.2,FailRerun,17,0.33333333,0.019607843,2.0833333,flaky
+0.2,Mean Planning,17,0.58333333,0.034313725,2.0833333,flaky
+0.2,Murphy Sampling,17,0.25,0.014705882,2.0833333,flaky
+0.2,OptimisticScoreCost,17,1,0.058823529,2.0833333,flaky
+0.2,ReproAlloc,17,0.83333333,0.049019608,2.0833333,flaky
+0.2,RerunK-10,17,0.41666667,0.024509804,2.0833333,flaky
+0.2,ScoreCost,17,0.83333333,0.049019608,2.0833333,flaky
+0.2,Uniform,17,0,0,2.0833333,flaky
+0.05,APGAI,6,0,0,6,always
+0.05,BayesUCB-Cost,6,0.5,0.083333333,6,always
+0.05,FailRerun,6,0.5,0.083333333,6,always
+0.05,Mean Planning,6,0.91666667,0.15277778,6,always
+0.05,Murphy Sampling,6,0,0,6,always
+0.05,OptimisticScoreCost,6,0.5,0.083333333,6,always
+0.05,ReproAlloc,6,1.1666667,0.19444444,6,always
+0.05,RerunK-10,6,0.5,0.083333333,6,always
+0.05,ScoreCost,6,0.75,0.125,6,always
+0.05,Uniform,6,0,0,6,always
+0.1,APGAI,6,0.83333333,0.13888889,6,always
+0.1,BayesUCB-Cost,6,1,0.16666667,6,always
+0.1,FailRerun,6,1,0.16666667,6,always
+0.1,Mean Planning,6,1.1666667,0.19444444,6,always
+0.1,Murphy Sampling,6,0.25,0.041666667,6,always
+0.1,OptimisticScoreCost,6,1.3333333,0.22222222,6,always
+0.1,ReproAlloc,6,2.5833333,0.43055556,6,always
+0.1,RerunK-10,6,1.25,0.20833333,6,always
+0.1,ScoreCost,6,2,0.33333333,6,always
+0.1,Uniform,6,0,0,6,always
+0.2,APGAI,6,4.5,0.75,6,always
+0.2,BayesUCB-Cost,6,2.3333333,0.38888889,6,always
+0.2,FailRerun,6,1.5833333,0.26388889,6,always
+0.2,Mean Planning,6,3.0833333,0.51388889,6,always
+0.2,Murphy Sampling,6,3.0833333,0.51388889,6,always
+0.2,OptimisticScoreCost,6,3.0833333,0.51388889,6,always
+0.2,ReproAlloc,6,4.8333333,0.80555556,6,always
+0.2,RerunK-10,6,2.0833333,0.34722222,6,always
+0.2,ScoreCost,6,3.9166667,0.65277778,6,always
+0.2,Uniform,6,0.083333333,0.013888889,6,always
+0.05,APGAI,5,0,0,2.0833333,high
+0.05,BayesUCB-Cost,5,0.33333333,0.066666667,2.0833333,high
+0.05,FailRerun,5,0,0,2.0833333,high
+0.05,Mean Planning,5,0.16666667,0.033333333,2.0833333,high
+0.05,Murphy Sampling,5,0,0,2.0833333,high
+0.05,OptimisticScoreCost,5,0.41666667,0.083333333,2.0833333,high
+0.05,ReproAlloc,5,0.33333333,0.066666667,2.0833333,high
+0.05,RerunK-10,5,0.083333333,0.016666667,2.0833333,high
+0.05,ScoreCost,5,0.25,0.05,2.0833333,high
+0.05,Uniform,5,0,0,2.0833333,high
+0.1,APGAI,5,0.66666667,0.13333333,2.0833333,high
+0.1,BayesUCB-Cost,5,0.41666667,0.083333333,2.0833333,high
+0.1,FailRerun,5,0,0,2.0833333,high
+0.1,Mean Planning,5,0.58333333,0.11666667,2.0833333,high
+0.1,Murphy Sampling,5,0,0,2.0833333,high
+0.1,OptimisticScoreCost,5,0.75,0.15,2.0833333,high
+0.1,ReproAlloc,5,0.66666667,0.13333333,2.0833333,high
+0.1,RerunK-10,5,0.33333333,0.066666667,2.0833333,high
+0.1,ScoreCost,5,0.41666667,0.083333333,2.0833333,high
+0.1,Uniform,5,0,0,2.0833333,high
+0.2,APGAI,5,0.75,0.15,2.0833333,high
+0.2,BayesUCB-Cost,5,0.83333333,0.16666667,2.0833333,high
+0.2,FailRerun,5,0.33333333,0.066666667,2.0833333,high
+0.2,Mean Planning,5,0.58333333,0.11666667,2.0833333,high
+0.2,Murphy Sampling,5,0.25,0.05,2.0833333,high
+0.2,OptimisticScoreCost,5,1,0.2,2.0833333,high
+0.2,ReproAlloc,5,0.83333333,0.16666667,2.0833333,high
+0.2,RerunK-10,5,0.41666667,0.083333333,2.0833333,high
+0.2,ScoreCost,5,0.83333333,0.16666667,2.0833333,high
+0.2,Uniform,5,0,0,2.0833333,high
+0.05,APGAI,12,0,0,0,moderate
+0.05,BayesUCB-Cost,12,0,0,0,moderate
+0.05,FailRerun,12,0,0,0,moderate
+0.05,Mean Planning,12,0,0,0,moderate
+0.05,Murphy Sampling,12,0,0,0,moderate
+0.05,OptimisticScoreCost,12,0,0,0,moderate
+0.05,ReproAlloc,12,0,0,0,moderate
+0.05,RerunK-10,12,0,0,0,moderate
+0.05,ScoreCost,12,0,0,0,moderate
+0.05,Uniform,12,0,0,0,moderate
+0.1,APGAI,12,0,0,0,moderate
+0.1,BayesUCB-Cost,12,0,0,0,moderate
+0.1,FailRerun,12,0,0,0,moderate
+0.1,Mean Planning,12,0,0,0,moderate
+0.1,Murphy Sampling,12,0,0,0,moderate
+0.1,OptimisticScoreCost,12,0,0,0,moderate
+0.1,ReproAlloc,12,0,0,0,moderate
+0.1,RerunK-10,12,0,0,0,moderate
+0.1,ScoreCost,12,0,0,0,moderate
+0.1,Uniform,12,0,0,0,moderate
+0.2,APGAI,12,0,0,0,moderate
+0.2,BayesUCB-Cost,12,0,0,0,moderate
+0.2,FailRerun,12,0,0,0,moderate
+0.2,Mean Planning,12,0,0,0,moderate
+0.2,Murphy Sampling,12,0,0,0,moderate
+0.2,OptimisticScoreCost,12,0,0,0,moderate
+0.2,ReproAlloc,12,0,0,0,moderate
+0.2,RerunK-10,12,0,0,0,moderate
+0.2,ScoreCost,12,0,0,0,moderate
+0.2,Uniform,12,0,0,0,moderate
+0.05,APGAI,8,0,0,8,all_orders
+0.05,BayesUCB-Cost,8,0.83333333,0.10416667,8,all_orders
+0.05,FailRerun,8,0.5,0.0625,8,all_orders
+0.05,Mean Planning,8,1.0833333,0.13541667,8,all_orders
+0.05,Murphy Sampling,8,0,0,8,all_orders
+0.05,OptimisticScoreCost,8,0.91666667,0.11458333,8,all_orders
+0.05,ReproAlloc,8,1.5,0.1875,8,all_orders
+0.05,RerunK-10,8,0.58333333,0.072916667,8,all_orders
+0.05,ScoreCost,8,0.91666667,0.11458333,8,all_orders
+0.05,Uniform,8,0,0,8,all_orders
+0.1,APGAI,8,1.5,0.1875,8,all_orders
+0.1,BayesUCB-Cost,8,1.4166667,0.17708333,8,all_orders
+0.1,FailRerun,8,1,0.125,8,all_orders
+0.1,Mean Planning,8,1.75,0.21875,8,all_orders
+0.1,Murphy Sampling,8,0.25,0.03125,8,all_orders
+0.1,OptimisticScoreCost,8,2.0833333,0.26041667,8,all_orders
+0.1,ReproAlloc,8,3.1666667,0.39583333,8,all_orders
+0.1,RerunK-10,8,1.5833333,0.19791667,8,all_orders
+0.1,ScoreCost,8,2.4166667,0.30208333,8,all_orders
+0.1,Uniform,8,0,0,8,all_orders
+0.2,APGAI,8,5.25,0.65625,8,all_orders
+0.2,BayesUCB-Cost,8,3.1666667,0.39583333,8,all_orders
+0.2,FailRerun,8,1.8333333,0.22916667,8,all_orders
+0.2,Mean Planning,8,3.6666667,0.45833333,8,all_orders
+0.2,Murphy Sampling,8,3.25,0.40625,8,all_orders
+0.2,OptimisticScoreCost,8,4.0833333,0.51041667,8,all_orders
+0.2,ReproAlloc,8,5.5833333,0.69791667,8,all_orders
+0.2,RerunK-10,8,2.5,0.3125,8,all_orders
+0.2,ScoreCost,8,4.75,0.59375,8,all_orders
+0.2,Uniform,8,0.083333333,0.010416667,8,all_orders
+0.05,APGAI,9,0,0,0.083333333,some_orders
+0.05,BayesUCB-Cost,9,0,0,0.083333333,some_orders
+0.05,FailRerun,9,0,0,0.083333333,some_orders
+0.05,Mean Planning,9,0,0,0.083333333,some_orders
+0.05,Murphy Sampling,9,0,0,0.083333333,some_orders
+0.05,OptimisticScoreCost,9,0,0,0.083333333,some_orders
+0.05,ReproAlloc,9,0,0,0.083333333,some_orders
+0.05,RerunK-10,9,0,0,0.083333333,some_orders
+0.05,ScoreCost,9,0.083333333,0.0092592593,0.083333333,some_orders
+0.05,Uniform,9,0,0,0.083333333,some_orders
+0.1,APGAI,9,0,0,0.083333333,some_orders
+0.1,BayesUCB-Cost,9,0,0,0.083333333,some_orders
+0.1,FailRerun,9,0,0,0.083333333,some_orders
+0.1,Mean Planning,9,0,0,0.083333333,some_orders
+0.1,Murphy Sampling,9,0,0,0.083333333,some_orders
+0.1,OptimisticScoreCost,9,0,0,0.083333333,some_orders
+0.1,ReproAlloc,9,0.083333333,0.0092592593,0.083333333,some_orders
+0.1,RerunK-10,9,0,0,0.083333333,some_orders
+0.1,ScoreCost,9,0,0,0.083333333,some_orders
+0.1,Uniform,9,0,0,0.083333333,some_orders
+0.2,APGAI,9,0,0,0.083333333,some_orders
+0.2,BayesUCB-Cost,9,0,0,0.083333333,some_orders
+0.2,FailRerun,9,0.083333333,0.0092592593,0.083333333,some_orders
+0.2,Mean Planning,9,0,0,0.083333333,some_orders
+0.2,Murphy Sampling,9,0.083333333,0.0092592593,0.083333333,some_orders
+0.2,OptimisticScoreCost,9,0,0,0.083333333,some_orders
+0.2,ReproAlloc,9,0.083333333,0.0092592593,0.083333333,some_orders
+0.2,RerunK-10,9,0,0,0.083333333,some_orders
+0.2,ScoreCost,9,0,0,0.083333333,some_orders
+0.2,Uniform,9,0,0,0.083333333,some_orders
+0.05,APGAI,6,0,0,0,no_order
+0.05,BayesUCB-Cost,6,0,0,0,no_order
+0.05,FailRerun,6,0,0,0,no_order
+0.05,Mean Planning,6,0,0,0,no_order
+0.05,Murphy Sampling,6,0,0,0,no_order
+0.05,OptimisticScoreCost,6,0,0,0,no_order
+0.05,ReproAlloc,6,0,0,0,no_order
+0.05,RerunK-10,6,0,0,0,no_order
+0.05,ScoreCost,6,0,0,0,no_order
+0.05,Uniform,6,0,0,0,no_order
+0.1,APGAI,6,0,0,0,no_order
+0.1,BayesUCB-Cost,6,0,0,0,no_order
+0.1,FailRerun,6,0,0,0,no_order
+0.1,Mean Planning,6,0,0,0,no_order
+0.1,Murphy Sampling,6,0,0,0,no_order
+0.1,OptimisticScoreCost,6,0,0,0,no_order
+0.1,ReproAlloc,6,0,0,0,no_order
+0.1,RerunK-10,6,0,0,0,no_order
+0.1,ScoreCost,6,0,0,0,no_order
+0.1,Uniform,6,0,0,0,no_order
+0.2,APGAI,6,0,0,0,no_order
+0.2,BayesUCB-Cost,6,0,0,0,no_order
+0.2,FailRerun,6,0,0,0,no_order
+0.2,Mean Planning,6,0,0,0,no_order
+0.2,Murphy Sampling,6,0,0,0,no_order
+0.2,OptimisticScoreCost,6,0,0,0,no_order
+0.2,ReproAlloc,6,0,0,0,no_order
+0.2,RerunK-10,6,0,0,0,no_order
+0.2,ScoreCost,6,0,0,0,no_order
+0.2,Uniform,6,0,0,0,no_order
